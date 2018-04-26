@@ -89,8 +89,5 @@ _Thương hiệu đồng hồ Bulova làm nên sức nóng cho đồng hồ đí
 > _Trong nhịp sống hiện nay thì một thiết kế cao cấp chính hãng được xem là quyền được an tâm, chọn cho mình hình ảnh chính hãng song hành cùng phong cách. Đồng Hồ Hải Triều là sự lựa chọn hàng đầu hiện nay. Mọi thông tin chi tiết tham khảo thêm tại donghohaitrieu.com và hotline 1900677._  
 
   
-  
-**Nguồn Tham Khảo**: [**_http://donghodoanhnhan.vn/tin-tuc-dong-ho/dong-ho-dinh-da-bulova-chuyen-minh-sang-trong-dang-lua-chon.html_**](http://donghodoanhnhan.vn/tin-tuc-dong-ho/dong-ho-dinh-da-bulova-chuyen-minh-sang-trong-dang-lua-chon.html)  
-  
 
 **YKFDUONG - NTLTRUONG**
